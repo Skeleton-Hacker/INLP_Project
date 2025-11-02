@@ -1,0 +1,19 @@
+question,answer
+Which are the lowest 4 fares among those who didn't survive?,"[0, 0, 0, 0]"
+Could you list the youngest 3 ages among the survivors?,"[1, 1, 1]"
+"On average, how much fare did the passengers pay?",32.31
+How many unique passenger classes are present in the dataset?,3
+How many passengers boarded without any siblings or spouses?,604
+"What are the top 4 age ranges ('30-50', '18-30', '0-18', '50+') with the highest number of survivors?","['30-50', '18-30', '0-18', '50+']"
+What's the maximum age of the passengers?,80.0
+Is every passenger's name unique?,True
+Did any children below the age of 18 survive?,True
+Which passenger class has the highest number of survivors?,1
+Were there any female passengers in the 3rd class who survived?,True
+What are the oldest 3 ages among the survivors?,"[80, 63, 63]"
+"What's the most common age range among passengers: (0-18, 18-30, 30-50, 50+)?",18-30
+Which are the top 4 fares paid by survivors?,"[512.329, 512.329, 512.329, 263]"
+"Among those who survived, which fare range was the most common: (0-50, 50-100, 100-150, 150+)?",0-50
+"Could you list the 3 fare ranges present in the dataset with the least survivors: (0-50, 50-100, 100-150, 150+)?","['50-100', '150+', '100-150']"
+Were there any passengers who paid a fare of more than $500?,True
+Name the top 3 passenger classes by survival rate.,"[1, 2, 3]"

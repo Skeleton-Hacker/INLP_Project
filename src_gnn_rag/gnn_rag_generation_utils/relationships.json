@@ -1,0 +1,12 @@
+[
+  {
+    "head_column": "column_name_1",
+    "relation_name": "meaningful_relationship_name",
+    "tail_column": "column_name_2"
+  },
+  {
+    "head_column": "column_name_3",
+    "relation_name": "another_relationship",
+    "tail_column": "column_name_4"
+  }
+]

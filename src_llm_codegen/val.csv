@@ -1,0 +1,132 @@
+question,answer,dataset
+Name the top 3 Pokémon with the highest total stats.,"['Eternamax Eternatus', 'Mega Mewtwo X', 'Mega Mewtwo Y']",051_Pokemon
+Enumerate the blood pressure levels of the top 5 individuals with the highest Diabetes Pedigree Function scores.,"[0, 0, 0, 0, 0]",028_Predict
+List the top 3 most frequent speakers in the dataset. If two have the same count go by alphabetical order. ,"['Alex Gendler', 'Iseult Gillespie', 'Emma Bryce']",037_Ted
+"What are the top 4 states among companies with a disbursement gross greater than $1,000,000?","['CA', 'TX', 'FL', 'AZ']",043_Predict
+Does the song with the longest duration also have the highest energy?,False,045_Predict
+Which profession has the highest Emotional_Range?,Mortgage Banker,052_Professional
+Are all incidents reported on Mondays resolved?,False,011_SF
+What's the largest surface listed?,5504.0,020_Real
+What is the average age of participants who have the same race as their partner?,26.390236506973924,040_Speed
+"Are all movies from the USA, with more than 80 minutes duration in the drama genre, in English?",False,044_IMDb
+What are the five types of properties more frequently listed?,"['Piso', 'Chalet', 'Apartamento', 'Chalet adosado', 'Chalet unifamiliar']",020_Real
+What are the 3 lowest BMIs among people who smoke?,"[15.7, 16.7, 16.7]",038_Stroke
+"During which period of the day is Brownie"" most frequently bought?""", afternoon,060_Bakery
+Is the maximum level of Extraversion greater than the maximum level of Agreeableness?,True,052_Professional
+What are the top 2 recency values among our customers?,"[99, 99]",032_Delicatessen
+What's the average rating across all reviews?,4.097755610972569,031_Trustpilot
+Which company size has the most job listings?,1001 to 5000 employees,048_Data
+List the highest 5 count values.,"[40580, 39899, 38430, 28524, 24452]",036_US
+Which are the three lowest Ladder scores in Western Europe?,"[5.514999866, 5.53550005, 5.910900116]",034_World
+Which 4 agencies handle the most complaints?,"['NYPD', 'HPD', 'DOT', 'DSNY']",005_NYC
+What are the top 2 genders among people who expected no match?,"['female', 'male']",040_Speed
+Do all customers have phone service?,True,021_Telco
+List the bottom 3 average monthly searches for URLs with medium competition.,"[50, 50, 50]",025_Data
+Does the author with the most retweets also have the most replies?,True,054_Joe
+Which organization has the patent with the highest number of claims?,Massachusetts Institute of Technology,053_Patents
+Does the dataset contain customers who are under the age of 18?,False,047_Bank
+From which country is the oldest individual who reflected?,USA,039_Happy
+What are the 4 highest ratings given by reviewers?,"[5, 4, 3, 2]",010_ECommerce
+What is the most common preferred foot amongst players?,Right,007_Fifa
+Are there patents of the 'design' type?,True,053_Patents
+What are the top 2 genders by average fare paid?,"['female', 'male']",002_Titanic
+Which Pokémon has the lowest speed stat?,Shuckle,051_Pokemon
+What is the minimum resting blood pressure among the patients?,0,012_Heart
+List the top 5 locations where the most incidents have occurred. If there are two or more with the same number order them alphabetically,"['Arnhem', 'Beirut International Airport (BEY)', 'Glasgow-Preswick Airport', 'Havana-José Martí International Airport (HAV)', 'Miami International Airport, FL (MIA)']",019_Aircraft
+Is 'Angelica' listed as a food name in the dataset?,True,015_Food
+Name the 4 most common payment methods.,"['Electronic check', 'Mailed check', 'Bank transfer (automatic)', 'Credit card (automatic)']",021_Telco
+What's the longest duration a property has been listed?,2535.0,020_Real
+What is the most common number of programming languages used by participants on a regular basis?,2,030_Professionals
+Identify the top 2 ethnic groups with the most representation among the respondents.,"['White (not Hispanic, Latino or Spanish origin)', 'Black or African American (not Hispanic, Latino or Spanish origin)']",058_US
+What are the 5 highest unique number of times a user is mentioned? Exclude empty references.,"[16, 10, 6, 5, 5]",054_Joe
+Is there any employee with more than 100 hours per month on average?,True,033_Employee
+How many respondents in the survey are eligible to vote?,1315,058_US
+List the quality ratings of the bottom 4 wines with the lowest pH level.,"['4', '6', '6', '8']",026_Predicting
+List the bottom 6 skin tone values based on frequency.,"[2, 1, 6, 0, 7, 8]",003_Love
+What is the title of the billionaire with the lowest rank?,,001_Forbes
+Which are the 3 provinces with the most car listings? If there is a tie then use reverse alphabetical order.,"['Madrid', 'Barcelona', 'Valencia']",059_Second
+What are the top 4 numbers of claims in the patents?,"[100, 96, 93, 88]",053_Patents
+How many unique keywords are present in the dataset?,6,025_Data
+Name the 2 most frequently occurring aircraft operators in the dataset.,"['USAAF', 'USAF']",019_Aircraft
+Do all reviews come from the same department?,False,010_ECommerce
+What are the top 2 residence types of people with hypertension?,"['Rural', 'Urban']",038_Stroke
+What is the Police District with the most incidents?,Central,011_SF
+Are all participants who expected more than 5 matches male?,True,040_Speed
+Who is the author with the most followers?,Joe Biden,054_Joe
+What is the country of the English language movie with the longest duration?,Argentina,044_IMDb
+"List the top 4 most frequent terms in the ""Clusters II"" column.","['year, work, new', 'google, web, firefox, open', 'apple, linux, rust, iphone', 'facebook, twitter, die, account']",017_Hacker
+Which origin has the lowest latitude?,Guáanica,036_US
+What is the scientific name of the food named 'Colorado pinyon'?,Pinus edulis,015_Food
+What is the primary type of the Pokémon with the highest defense stat?,Poison,051_Pokemon
+Which month had the lowest average wind speed?,October,023_Climate
+What's the maximum number of retweets a tweet has received?,44,041_Airline
+How many rental properties are there in the dataset?,20776,014_Airbnb
+How many posts do not contain any mentions of other users?,3788,050_ING
+What are the 5 oldest Ages of reviewers?,"[99, 99, 94, 94, 94]",010_ECommerce
+What are the top 3 number of injuries caused by tornadoes in the dataset?,"[1740, 1500, 1228]",008_Tornados
+Are there talks with more than a million views?,True,037_Ted
+What are the 5 highest property prices listed?,"[17000000.0, 13600000.0, 13250000.0, 13000000.0, 12000000.0]",020_Real
+What are the years of production of the bottom 4 ranked songs?,"[1965, 1966, 1967, 1968]",035_Billboard
+Are all respondents interested in politics?,False,057_Spain
+Are there any articles that have the material type 'Op-Ed'?,True,029_NYTimes
+Which 5 Pokémon have the lowest hp stats?,"['Shedinja', 'Diglett', 'Alolan Diglett', 'Magikarp', 'Pichu']",051_Pokemon
+List the lowest 2 defense stats of legendary Pokémon.,"[20, 31]",051_Pokemon
+What are the top 3 loan amounts in the dataset?,"[18424, 15945, 15857]",055_German
+Was the highest reported incident in the year 2023 filed online?,False,011_SF
+What's the most common gender among the survivors?,female,002_Titanic
+What's the highest age of an individual in the dataset?,233.0,039_Happy
+Does any wine have a pH level below 2.5?,False,026_Predicting
+Are all the quantities greater than 0?,False,065_RFM
+How many complaints were raised at midnight?,14811,005_NYC
+Who is the artist with the highest popularity score?,['Giveon'],045_Predict
+Provide the glucose levels of the 2 individuals with the highest insulin levels.,"[189, 197]",028_Predict
+How many reflections are from 'IND'?,16729,039_Happy
+What are the ages of the 5 oldest patients in the dataset?,"[77, 77, 76, 76, 75]",012_Heart
+What's the source of wealth for the youngest billionaire?,drugstores,001_Forbes
+What is the designation of the customer with ID 200002?,Executive,016_Holiday
+Identify the top 6 programming languages used regularly.,"['Python', 'SQL', 'R', 'Javascript', 'C++', 'Java']",030_Professionals
+Are there properties with zero bathrooms?,False,020_Real
+All recorded temperatures are above freezing point.,False,009_Central
+What is the family size of the student with the highest final grade (G3)?,GT3,042_Predict
+List the top 5 ranks of billionaires who are not self-made.,"[3, 10, 14, 16, 18]",001_Forbes
+Do we have any employees who suffered a work accident?,True,033_Employee
+How many respondents have a high school degree or less as their highest level of education?,0,058_US
+Is the average final grade (G3) of students who consume a lot of alcohol (Dalc > 2) lower than those who don't?,True,042_Predict
+What are the bottom 3 weights of the entities?,"[1.0, 1.0, 1.0]",063_Influencers
+List the BMI of the bottom 3 individuals with the lowest glucose levels.,"[32.0, 32.0, 32.0]",028_Predict
+What is the maximum number of legs an animal has?,8,064_Clustering
+Does the song with the lowest rank contain the word 'love' in its lyrics?,True,035_Billboard
+Which job title has the highest average salary?,"Director II, Data Science - GRM Actuarial",048_Data
+What is the average age of the reviewers?,43.198543813335604,010_ECommerce
+What is the average number of favorites per tweet?,5081.805590062112,049_Boris
+What are the top 4 songs by rank produced in the most recent year?,"['uptown funk', 'thinking out loud', 'see you again', 'trap queen']",035_Billboard
+What is the maximum fixed acidity level found in the dataset?,15.9,026_Predicting
+Who are the 4 users by name apart from the author who are mentioned the most often?,"[KamalaHarris, DrBiden, BarackObama, NRA]",054_Joe
+In which 'NUTS1' region do we find the highest average RETRINOIN?,COMUNIDAD DE MADRID,024_Salary
+How many unique sectors are there in the dataset?,20,043_Predict
+What are the 5 highest number of comments?,"[6449.0, 4931.0, 3424.0, 3006.0, 2984.0]",037_Ted
+What is the total number of roller coasters designed by 'Edwin Madeupname' in the dataset?,0,013_Roller
+List the youngest 3 ages of billionaires who have a philanthropy score of 5.,"[48.0, 83.0, 83.0]",001_Forbes
+"List the 4 seasons ranked by average solar radiation, from highest to lowest.","['Summer', 'Spring', 'Autumn', 'Winter']",023_Climate
+What are the 4 most common years of the cars?,"[2016.0, 2017.0, 2019.0, 2020.0]",059_Second
+What is the acceptance rate of the host of the property that can accommodate the most number of guests?,100%,014_Airbnb
+What's the highest rating a company has received?,5.0,048_Data
+How many reviews were made in 2019?,786,061_Disneyland
+"Are there any properties with a price over 1,000,000?",True,020_Real
+What are the top 5 ages of participants who got a match?,"[42.0, 42.0, 42.0, 42.0, 39.0]",040_Speed
+Identify the top 4 numbers of descendants.,"[4576.0, 3678.0, 3676.0, 3463.0]",017_Hacker
+Are there any reflections with more than 10 sentences?,True,039_Happy
+How many unique clubs are there in the dataset?,683,007_Fifa
+Are all movies with votes greater than 90 from the USA in English?,True,044_IMDb
+Name the 6 foods with the least amount of protein.,"['candy', 'black tea', 'bacon', 'champagne', 'red wine', 'red apple']",056_Emoji
+Were there any complaints raised in April?,True,005_NYC
+What's the highest score received by an entry?,6015,017_Hacker
+In which language is the tweet with the most retweets written?,und,062_Trump
+Are there any female respondents who belong to the ESTE NUTS1 region?,True,024_Salary
+What are the top 3 highest review scores for location?,"[5.0, 5.0, 5.0]",006_London
+What are the top 3 values of Openness to Change across all professions?,"[0.7557249985959847, 0.7413189187628788, 0.7034528053640179]",052_Professional
+How many borrowers are older than 50?,113,055_German
+Did any respondent indicate that they will not vote?,True,057_Spain
+What is the maximum quantity ordered in a single transaction?,80995,065_RFM
+What is the sector of the company with the most number of employees?,Health care and social assistance,043_Predict
+Enumerate the 4 highest amounts of total fat found in the foods.,"[0.995, 0.4924, 0.3099, 0.281]",056_Emoji

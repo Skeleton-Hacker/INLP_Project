@@ -1,0 +1,37 @@
+[
+  {
+    "head_column": "Name",
+    "relation_name": "has survival status",
+    "tail_column": "Survived"
+  },
+  {
+    "head_column": "Name",
+    "relation_name": "boarded in class",
+    "tail_column": "Pclass"
+  },
+  {
+    "head_column": "Name",
+    "relation_name": "has gender",
+    "tail_column": "Sex"
+  },
+  {
+    "head_column": "Name",
+    "relation_name": "has age",
+    "tail_column": "Age"
+  },
+  {
+    "head_column": "Name",
+    "relation_name": "has siblings spouses aboard",
+    "tail_column": "Siblings_Spouses Aboard"
+  },
+  {
+    "head_column": "Name",
+    "relation_name": "has parents children aboard",
+    "tail_column": "Parents_Children Aboard"
+  },
+  {
+    "head_column": "Name",
+    "relation_name": "paid fare",
+    "tail_column": "Fare"
+  }
+]

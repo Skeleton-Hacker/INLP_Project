@@ -1,0 +1,22 @@
+question,answer
+List the top 4 ranks of female billionaires.,"[14, 18, 21, 30]"
+Which category does the richest billionaire belong to?,Automotive
+Is there a non-self-made billionaire in the top 5 ranks?,True
+What is the age of the youngest billionaire?,19.0
+What's the gender of the billionaire with the highest philanthropy score?,M
+Is the city with the most billionaires in the United States?,True
+How many billionaires are there from the 'Technology' category?,343
+What's the rank of the wealthiest non-self-made billionaire?,3
+What's the total worth of billionaires in the 'Automotive' category?,583600
+Is the person with the highest net worth self-made?,True
+List the top 2 final worth values of billionaires in the 'Automotive' category.,"[219000, 44800]"
+List the 4 categories with the fewest billionaires.,"['Telecom', 'Logistics', 'Sports', 'Gambling & Casinos']"
+What's the country of origin of the oldest billionaire?,United States
+List the top 3 countries with the most billionaires.,"['United States', 'China', 'India']"
+List the highest 6 final worth values of billionaires in the 'Technology' category.,"[171000, 129000, 111000, 107000, 106000, 91400]"
+Does the oldest billionaire have a philanthropy score of 5?,False
+List the 2 countries with the least number of billionaires. If there are more than two with the same number take the first two alphabetically.,"['Algeria', 'Andorra']"
+List the 4 cities where the four youngest billionaires live.,"['', 'Los Angeles', 'Jiaozuo', 'Oslo']"
+List the top 2 most common sources of wealth for billionaires.,"['real estate', 'investments']"
+How many billionaires have a philanthropy score above 3?,25
+Does the youngest billionaire identify as male?,True

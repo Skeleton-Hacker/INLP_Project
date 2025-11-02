@@ -1,0 +1,14 @@
+pybind11
+scikit-learn
+protobuf
+openai
+transformers
+trl
+peft
+datasets
+accelerate
+pybind11
+networkx
+graph-walker
+sentencepiece
+tqdm

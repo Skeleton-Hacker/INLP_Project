@@ -1,0 +1,1178 @@
+question,answer
+What's the highest total stat value found in the dataset?,NUMERIC
+Is there a patent containing the word 'communication' in the title?,BOOLEAN
+Which song's lyrics contain the word 'love' the most times?,TEXT
+How many talks have more than 500 comments?,NUMERIC
+List the 5 origins with the highest average latitude values.,LIST
+What are the 4 most common chest pain types among male patients?,LIST
+Which food contains the most sugar?,TEXT
+List the age of the 6 youngest individuals in the dataset.,LIST
+"On average, how many photos are provided for the cars?",NUMERIC
+Are there any trips with a total distance greater than 30 miles?,BOOLEAN
+How many cars are from the year 2020?,NUMERIC
+Is the average age of participants who got a match higher than those who didn't?,BOOLEAN
+What are the 6 lowest final grades of students who don't want to take higher education?,LIST
+What is the maximum weight of an entity?,NUMERIC
+What are the ranks of the top 3 songs with the most occurrences of the word 'love' in their lyrics?,LIST
+What are the 5 jobs of borrowers with the maximum number of existing loans?,LIST
+How many participants had a match?,NUMERIC
+What is the most common job category for borrowers?,TEXT
+Is 'Unmarried' listed as a marital status in the dataset?,BOOLEAN
+What are the 5 most common smoking statuses among people with a stroke?,LIST
+What are the top 3 (not necessarily unique) ratings given by reviewers from Australia?,LIST
+How many respondents wear glasses all the time?,NUMERIC
+What are the top 4 ages of students whose mother's education level is above 3?,LIST
+What are the top 3 speeds (in mph) of roller coasters in the dataset?,LIST
+Which airline has the most tweets with negative sentiment?,TEXT
+Can you name the three regions that have the most countries with a Ladder score above 7 and a Generosity score above 0.2?,LIST
+How many unique hosts are there in the dataset?,NUMERIC
+How many incidents occurred in January 2022?,NUMERIC
+What's the most common marital status in the database?,TEXT
+How many unique clothing items are there in the dataset?,NUMERIC
+Enumerate the product lines of the bottom 2 purchases with the lowest total cost.,LIST
+Are all listings instantly bookable?,BOOLEAN
+What are the top 3 Social support scores among the countries in Sub-Saharan Africa?,LIST
+What are the 5 highest ages present in the dataset?,LIST
+What's the total number of properties listed?,NUMERIC
+What are the top 6 page rank norms of the entities?,LIST
+Are there any incidents that occurred at the same latitude and longitude more than once?,BOOLEAN
+How many unique customers are there in the dataset?,NUMERIC
+On which date did the first recorded trip occur?,TEXT
+What are the 2 deepest snow depth recorded in inches?,LIST
+What is the gender of the customer with the highest total purchase cost?,TEXT
+What are the retweet counts for the top 5 most favorited posts?,LIST
+List the 3 departments with the most number of promotions in the last 5 years that have at least one promotion. ,LIST
+List the 3 shortest talk durations in the dataset.,LIST
+What is the highest loan amount in the dataset?,NUMERIC
+What are the top 4 waves of people who have the same race as their partner?,LIST
+What are the most common 5 class types with the most combined total legs?,LIST
+What are the highest 3 years spent in the company? ,LIST
+What is the material type of the article with the longest headline?,TEXT
+Which 2 countries made the most transactions?,LIST
+Which are the lowest 4 fares among those who didn't survive?,LIST
+How many unique stock codes are there?,NUMERIC
+What is the average cholesterol level in the dataset?,NUMERIC
+Name the 4 most common rate codes used.,LIST
+From which country did 'Wise' receive the most reviews?,TEXT
+How many individuals have an insulin level above 150?,NUMERIC
+What property type has the most listings?,TEXT
+How many unique nationalities are present in the dataset?,NUMERIC
+Is it true that the athlete with the lowest ID is older than 30 years?,BOOLEAN
+What are the 5 most common mother's jobs among students with a final grade above 10?,LIST
+Did any day with maximum wind speed above 15 also have average wind speed below 5?,BOOLEAN
+What are the 3 lowest final grades of students who have more than 10 absences?,LIST
+What are the ages of the 4 youngest customers?,LIST
+Provide the lowest 5 rankings of URLs with low competition (if any).,LIST
+How many customers are there in the dataset?,NUMERIC
+List the top 4 ranks of female billionaires.,LIST
+Could you list the youngest 3 ages among the survivors?,LIST
+Are there any wines with residual sugar above 15g/dm^3?,BOOLEAN
+In which province are the most cars located?,TEXT
+What are the lowest 4 number of sentences?,LIST
+What are the top 4 hours with the most complaints?,LIST
+"On average, how many descendants does an entry have?",NUMERIC
+Which is the most common party identification among respondents?,TEXT
+What is the average number of retweets?,NUMERIC
+What is the maximum number of pregnancies recorded in the dataset?,NUMERIC
+Do we have any records originating from 'Jefferson'?,BOOLEAN
+What are the oldest 5 ages of people with strokes?,LIST
+List the 3 highest numbers of onboard crew in incidents.,LIST
+Provide the number of keywords in the bottom 2 articles with the least number of keywords.,LIST
+List the top 5 recorded RETRINOIN values.,LIST
+Which artist has the song with the highest rank in 1965?,TEXT
+What are the top 4 jobs of borrowers with the longest loan duration?,LIST
+What are the 2 highest speed stats of Pokémon in the fourth generation?,LIST
+Are there records where the latitude of the destination is greater than 60?,BOOLEAN
+Are there any organizations in the dataset?,BOOLEAN
+What's the highest monthly charge?,NUMERIC
+Are there any venomous animals in the dataset?,BOOLEAN
+What are the 2 unique host locations with the most listings?,LIST
+Are all roller coasters in the dataset designed by 'Werner Stengel' removed?,BOOLEAN
+What is the property type of the listing with the most reviews?,TEXT
+"On average, how much fare did the passengers pay?",NUMERIC
+How many employees have been promoted in the last 5 years?,NUMERIC
+Which are the top 4 events with the highest average number of comments?,LIST
+What's the highest amount of protein (in grams) found in a food item?,NUMERIC
+Report the 4 highest toll amounts paid.,LIST
+What food has the highest calorie content?,TEXT
+What's the total number of incidents reported online?,NUMERIC
+What is the maximum number of bedrooms in a property?,NUMERIC
+What is the marital status of the customer with ID 200003?,TEXT
+list the highest average 3 years of machine learning experience.,LIST
+What are the 6 lowest cholesterol levels in the dataset?,LIST
+What are the five customer IDs with the highest credit limit?,LIST
+What are the jobs of the oldest 2 borrowers?,LIST
+What are the 5 most common banks among companies with an approval year earlier than 2000?,LIST
+List the 5 highest calorie counts found in the dataset.,LIST
+How many unique authors are present in the dataset?,NUMERIC
+What are the years of production of the top 3 songs with the word 'love' in their lyrics by the Beatles?,LIST
+What are the ages of the top 2 oldest borrowers?,LIST
+What are the 5 most common races among people who expected more than 5 matches?,LIST
+Which are the top 2 most reviewed categories in Class Name?,LIST
+What are the top 3 energy scores in the dataset?,LIST
+What is the average review score rating across all listings?,NUMERIC
+What are the descriptions of the 3 items with the highest quantities ordered?,LIST
+What are the 4 lowest x values in the dataset?,LIST
+How many unique sub groups are there in the dataset?,NUMERIC
+What are the top 4 most viewed talks' view counts?,LIST
+What is the highest number of retweets<gx:number> a single tweet has received?,NUMERIC
+What is the status of the roller coaster with the highest G-force?,TEXT
+What are the bottom five numbers of replies?,LIST
+Enumerate the lengths of the headlines of the top 5 articles with the longest headlines.,LIST
+What's the average income of our customers?,NUMERIC
+List the bottom 3 hair lengths in terms of frequency.,LIST
+What are the 3 highest maximum heart rates among the patients?,LIST
+Which are the bottom 4 professions in terms of Agreeableness?,LIST
+What are the top 2 family relations among students with a final grade below 10?,LIST
+What is the highest approval year in the dataset?,NUMERIC
+Which advertiser has listed the most properties?,TEXT
+Who are the six customer ids with the highest total revolving balance?,LIST
+What are the 2 prices of the least expensive properties?,LIST
+Are all Pokémon in the first generation legendary?,BOOLEAN
+What's the maximum weight of athletes in the dataset?,NUMERIC
+What are the top 2 most common types of aircraft damage?,LIST
+Do any complaints have 'Dog' as a descriptor?,BOOLEAN
+What are the 5 highest counts of listings by a single host for entire homes?,LIST
+List the years with the top 4 highest incident counts.,LIST
+Are there food items with 'Nuts' as their sub group?,BOOLEAN
+What are the top 3 numbers of favourites a tweet in the dataset has?,LIST
+What are the stock codes of the bottom 5 transactions with the lowest quantities ordered? If there is a tie go with numerical order.,LIST
+Which language is most commonly used in the tweets?,TEXT
+What are the 3 lowest numbers of matches expected by people who got a match?,LIST
+What is the most common language of the tweets?,TEXT
+Are there any players who are taller than 6 feet and have an agility score above 90?,BOOLEAN
+"What are the top 2 sectors among companies with a default amount greater than $500,000?",LIST
+Give the 6 most common resolutions for incidents.,TEXT
+List the bottom 5 average monthly hours among employees who were promoted in the last 5 years.,LIST
+What are the 5 highest numbers of onboard passengers in incidents?,LIST
+Are there any authors in the dataset who have more followers than people they are following?,BOOLEAN
+"On average, how many sentences are there in the reflections?",NUMERIC
+What are the bottom 2 animal names in terms of the number of legs? If there are more than two with the lowest number go with alphabetical order,LIST
+What is the maximum value of Self-enhancement across all professions?,NUMERIC
+Which 5 countries have the youngest average age of reflectors?,LIST
+What is the residence type of the person with the highest BMI?,TEXT
+How many unique passenger classes are present in the dataset?,NUMERIC
+Are there any transactions from the United Kingdom?,BOOLEAN
+Has there been any instance where the ground casualties were non-zero?,BOOLEAN
+How many passengers boarded without any siblings or spouses?,NUMERIC
+What are the lengths of the headlines of the top 4 articles with the most number of keywords?,LIST
+What is the gender of the student with the highest final grade (G3)?,TEXT
+How old are the 5 oldest customers in the dataset?,LIST
+Are there any TEDx events included?,BOOLEAN
+How many unique pickup locations are in the dataset?,NUMERIC
+What is the highest credit limit in the dataset?,NUMERIC
+What is the average page rank norm?,NUMERIC
+What is the average attack stat for all Pokémon?,NUMERIC
+Which are the 3 least common 'ANOS2' categories in the dataset?,LIST
+Which kind of patent is the most common?,TEXT
+What are the names of the top 2 songs with the most energy?,TEXT
+Which country had the lowest representation in the reviews?,TEXT
+Which 2 kinds of patents are the most prevalent?,LIST
+List the diabetes outcomes of the bottom 4 individuals with the lowest blood pressure.,LIST
+Is the most frequent hair color black?,BOOLEAN
+Which neighbourhood has the most listings?,TEXT
+On what date did the most destructive tornado (by injuries) occur?,TEXT
+How many borrowers have more than 1 existing loan?,NUMERIC
+What is the highest number of listings a single host has?,NUMERIC
+What are the number of appearances of the 3 most common groups?,LIST
+What is the most common chest pain type among patients?,TEXT
+What are the 3 most common ratings?,LIST
+What is the total number of retweets received by all authors in the dataset?,NUMERIC
+What is the description of the item with the highest unit price?,TEXT
+Are there more than 1000 participants who hope to become familiar with AWS in the next 2 years?,BOOLEAN
+What is the most frequently reviewed clothing item? If you find a tie answer with row order.,NUMERIC
+"On average, what is the sentiment confidence of the tweets?",NUMERIC
+Name the 4 most frequently occurring police districts.,TEXT
+What's the highest count value in the dataset?,NUMERIC
+Are all reviews_per_month values greater than 5?,BOOLEAN
+How many customers do we have in the dataset?,NUMERIC
+How many professions have an Emotional_Range above 0.5?,NUMERIC
+Are there patents associated with the organization 'IBM'?,BOOLEAN
+Who are the artists of the top 3 songs in 1965?,LIST
+What are the bottom 2 languages in terms of tweet count? If there are more than two give priority to those starting with the letter p,LIST
+Identify the highest 5 transaction numbers.,LIST
+Did any athlete from the team with the most participants win two gold medals?,BOOLEAN
+Which title is the most common among participants?,TEXT
+What are the top 3 Perceptions of corruption scores among the countries in Sub-Saharan Africa?,LIST
+Is the profession with the highest Openness the same as the profession with the highest Conscientousness?,BOOLEAN
+Which are the top 3 countries with the most 5-star reviews for 'Wise'?,LIST
+How many unique car models are listed?,NUMERIC
+Name the bottom 5 title text lengths.,LIST
+There were no days when the maximum temperature was below freezing point.,BOOLEAN
+What is the competition level of the highest-ranked URL?,TEXT
+"What type of post (original, reply, or other) is the most common in the dataset?",TEXT
+What are the locations of the top 5 roller coasters with the highest G-force?,TEXT
+List the 4 most common property types.,LIST
+Are there any job listings from companies founded before 1900?,BOOLEAN
+Does any customer with a rating strictly above 9 use 'Ewallet' as their payment method?,BOOLEAN
+What is the average BMI recorded in the dataset?,NUMERIC
+What are the top five most common ages of athletes?,LIST
+On which date was the lowest minimum temperature recorded?,TEXT
+What are the top 2 most common positions on the 'Constitutional organisation of the country (More Descentralization)' scale?,LIST
+How many unique reviewer locations are there?,NUMERIC
+Identify the top 3 years with the highest employee hiring.,LIST
+Is the customer with the highest total purchase cost a 'Member'?,BOOLEAN
+Which body complexity has the least number of respondents?,TEXT
+Are there more than 2000 customers with a monthly charge higher than $80?,BOOLEAN
+What is the lowest ranking value in the dataset?,NUMERIC
+List the top 5 'NUTS1' regions by frequency.,LIST
+Which sexual orientation has the highest representation?,TEXT
+What are the most common 4 class types with the most animals?,LIST
+Who is the preferred choice among the respondents for the upcoming election?,TEXT
+What are the top 4 path lengths of tornadoes in the dataset?,LIST
+How many unique neighbourhoods are there in the dataset?,NUMERIC
+What are the top 3 most common causes of incidents?,LIST
+What are the top 3 regions with the most countries with a Generosity score above 0.2?,LIST
+What is the language of the movie from the USA with the highest metascore?,TEXT
+Are there any customers who made a purchase using cash?,BOOLEAN
+What are the 3 origins with the highest average count?,LIST
+Are there any tweets categorized with 'Late Flight' as the negative reason?,BOOLEAN
+Is there a rental property with exactly 5 bedrooms?,BOOLEAN
+Is there any transaction that took place during the night?,BOOLEAN
+What are the bottom 3 income values among our customers?,LIST
+How many tweets are from 'Virgin America' airline?,NUMERIC
+Do all entities have a picture?,BOOLEAN
+Which are the highest 5 number of sentences?,LIST
+What is the customer type of the purchase with the lowest total cost?,TEXT
+Provide the bottom 6 scores in the dataset.,LIST
+What's the median satisfaction level of our employees?,NUMERIC
+What's the most common payment method?,TEXT
+Is the most favorited author mainly communicating in Spanish?,BOOLEAN
+What are the ages of the top 4 individuals with the highest number of pregnancies?,LIST
+Is the average number of retained jobs higher for companies located in urban (UrbanRural=1) areas than those in rural (UrbanRural=0) areas?,BOOLEAN
+How many participants are from the United Kingdom?,NUMERIC
+In which language are the patents written?,TEXT
+Which gender is most represented among the customers?,TEXT
+Which are the two most frequent income categories?,LIST
+Is the author who has the most favourites also the one with the most retweets?,BOOLEAN
+What are the 2 most common ST slopes among patients with heart disease?,LIST
+"How many movies from the USA, in the drama genre, have a metascore of 100?",NUMERIC
+Has any employee worked for more than 300 hours on average per month?,BOOLEAN
+Is it true that the song with the lowest popularity in the dataset is longer than 300000 ms?,BOOLEAN
+What is the lowest minimum temperature recorded?,NUMERIC
+What's the highest transaction number?,NUMERIC
+What is the state of the company with the highest disbursement gross?,TEXT
+What are the top 3 most common food groups?,LIST
+Is there any article published on '2021-01-05'?,BOOLEAN
+Which are the 2 companies represented in the dataset?,LIST
+How many unique types of incident categories are there in the dataset?,NUMERIC
+What is the highest number of keywords associated with a single article?,NUMERIC
+Which are the top 6 clubs in terms of the average potential score of their players?,LIST
+Can you show the 6 highest metascores among English language movies from the USA?,LIST
+How many unique marital statuses are there in the dataset?,NUMERIC
+Which are the 2 most reviewed categories in Division Name?,LIST
+Is there a reflection from 'USA' with over 5 sentences?,BOOLEAN
+Enumerate the ratings of the top 5 purchases with the highest total cost.,LIST
+How many food items are there in the dataset?,NUMERIC
+Which category does the richest billionaire belong to?,TEXT
+No tornado has a length greater than 100 miles.,BOOLEAN
+Were there any employees hired in 2019?,BOOLEAN
+Is the average duration of English language movies from the USA longer than those from non-USA countries?,BOOLEAN
+Which 3 user timezones have the most number of tweets?,LIST
+What's the maximum number of years an employee has been in the company?,NUMERIC
+List the 3 highest mileages present.,LIST
+"Which are the 5 weekdays with the most rain, ranked from highest to lowest?",LIST
+Are all companies with more than 10 employees located in an urban (UrbanRural=1) area?,BOOLEAN
+Which are the 2 lowest values of host response rates above 0% ?,LIST
+Did any incident result in the total destruction of the aircraft?,BOOLEAN
+Which club has the most players in the dataset?,TEXT
+Are there any respondents who participated in the 2016 Presidential election (four years ago) but are not planning to do so in the upcoming election?,BOOLEAN
+What are the top 2 most common groups? If there are two that have the same number of appearances give preference alphabetically.,LIST
+What are the 2 most common education levels among our customers?,LIST
+What is the most common sector among companies with a franchise code of 1?,TEXT
+Did any song released in the year 2020 in the dataset achieve the maximum popularity?,BOOLEAN
+Which are the top 2 states with the most tornado-related injuries? If in a tie then select alphabetically. ,TEXT
+What are the bottom 3 entities in terms of y-coordinates?,LIST
+How many respondents think it should be more difficult for companies to lay off workers?,NUMERIC
+What is the quality rating of the wine with the highest fixed acidity?,NUMERIC
+What is the average unit price?,NUMERIC
+Do we have respondents who fall under both PRIVADO control and NACIONAL market?,BOOLEAN
+Who is the author of the tweet with the most retweets?,TEXT
+What are the top 3 genres among English language movies from the USA with a metascore of 100?,LIST
+Who are the top 3 authors with the most followers?,LIST
+Which agency is least frequently handling complaints?,TEXT
+"On average, how many hours do employees work monthly?",NUMERIC
+What is the food name of the item with scientific name 'Tilia argentea'?,TEXT
+List the top 5 foods with the most calories.,LIST
+What are the 3 longest durations for English language movies from the USA with a metascore of 100?,LIST
+On what date did the longest tornado (by path length) occur?,TEXT
+What's the median of the average number of years participants have used machine learning methods?,NUMERIC
+Which are the 2 least common age categories in the dataset?,LIST
+Is the most visited URL related to 'no code data science'?,BOOLEAN
+Which location has the highest number of listings?,TEXT
+Are there more reviews with rating 5 from 'GB' than 'US'?,BOOLEAN
+Which are 4 most frequent income categories?,LIST
+Is there a listing that requires a minimum of 365 nights?,BOOLEAN
+What's the highest value for RETRINOIN_ac1q in the dataset?,NUMERIC
+Are there customers with 'King' as their pitched product?,BOOLEAN
+What's the most common marital status among our customers?,TEXT
+Are there any married individuals who reflected on 'exercise'?,BOOLEAN
+Enumerate the 4 foods with the most total fat.,LIST
+Who are the top 2 authors of the tweets with the most retweets?,TEXT
+What is the minimum level of Self-transcendence?,NUMERIC
+On how many different days were transactions recorded?,NUMERIC
+Are there survey participants who are not registered to vote?,BOOLEAN
+What's the total number of tweets from verified users?,NUMERIC
+What are the dates of the top 3 lowest minimum temperatures recorded?,TEXT
+Is there a food item with scientific name 'Tilia argentea'?,BOOLEAN
+Which negative reason is most commonly associated with 'American' airline?,TEXT
+Which car maker is the most common? If there is a tie then use alphabetical order.,TEXT
+What is the sub group of the food with scientific name 'Tilia argentea'?,TEXT
+What are the top 5 years for English language movies from the USA in the drama genre?,LIST
+Which customer has the highest total charge?,TEXT
+What are the top 4 average salaries for job titles in the dataset?,LIST
+What is the name of the first animal in the dataset that is venomous?,TEXT
+Is the Mayor's office of special enforcement one of the agencies handling complaints?,BOOLEAN
+"On average, how many times is each origin-destination pair reported?",NUMERIC
+Is the average glucose level higher for males than females?,BOOLEAN
+What are the top 3 URLs with the highest average monthly searches?,LIST
+What is the payment method used for the purchase with the highest total cost?,TEXT
+Rank the lowest 4 longitude values for origins.,LIST
+In which region can you find the majority of countries with a Social support score above 0.7?,TEXT
+How many unique food groups are there in the dataset?,NUMERIC
+Is there a food item with 'Fruits' as its group?,BOOLEAN
+Do all animals breathe?,BOOLEAN
+Which country does the customer with the lowest ID come from?,TEXT
+What's the total number of customers?,NUMERIC
+Is there a rental property listed by a superhost that is instantly bookable?,BOOLEAN
+Do any entries have a negative sentiment according to the Cardiff NLP model?,BOOLEAN
+Identify the top 3 weekdays based on entry frequency.,LIST
+Name the top 5 civil statuses represented in the dataset.,LIST
+How many unique organizations have patents listed?,NUMERIC
+What is the maximum number of favorites received for a single tweet?,NUMERIC
+Are there any reviews with a rating of 1?,BOOLEAN
+What is the most common income category of the customers?,TEXT
+Which country has the highest average number of sentences in their reflections?,TEXT
+What are the languages of the 5 least favorited posts?,LIST
+Which day of the week has the most entries?,TEXT
+What are the top 4 geographies represented in the dataset?,LIST
+What are the 4 highest monthly charges?,LIST
+What is the diabetes outcome for the person with the highest BMI?,NUMERIC
+"Are there any countries in Western Europe with a Perceptions of corruption score above 0.5, a Ladder score above 7, and a Social support score above 0.7?",BOOLEAN
+What are the 2 most common services for which customers have multiple lines?,LIST
+What are the 2 types of properties which are listed more frequently?,LIST
+What was the cause of the incident that resulted in the most fatalities?,TEXT
+What is the picture URL of the entity with the maximum weight?,TEXT
+List the 3 most recent patents by their ID.,LIST
+"Is the term 'linux' mentioned in the ""Clusters II"" column?",BOOLEAN
+What are the top 4 approval years for companies in the state of CA?,LIST
+What are the top 2 most common pitched products?,LIST
+What is the language of the most favorited post?,TEXT
+Identify the 5 largest total amounts paid for trips.,LIST
+What is the average overall score of players from France?,NUMERIC
+What is the name of the user who is most often named in the dataset?,TEXT
+What are the 4 lowest wind speeds ever recorded?,LIST
+What is the highest maximum temperature recorded?,NUMERIC
+List the diabetes outcomes of the bottom 2 individuals with the lowest BMI.,LIST
+Name the 4 oldest roller coasters in the dataset.,TEXT
+What's the maximum number of web purchases made by a customer?,NUMERIC
+Identify the highest 3 unique county codes present in the dataset.,LIST
+Who is the author with the highest number of user favourites?,TEXT
+What is the most common source of tweets?,TEXT
+How many entries are in the Autumn season?,NUMERIC
+Which year had the highest number of employees hired?,NUMERIC
+Which are the top 3 clubs in terms of the total value (in €) of their players?,LIST
+How many unique food items are there in the dataset?,NUMERIC
+What are the bottom 3 reviewer locations in terms of average rating?,LIST
+Which 5 events have the shortest average talk durations?,LIST
+What are the top 3 overall scores in the dataset?,LIST
+What is the most frequent age group among the respondents?,TEXT
+list the top 4 most common job titles.,LIST
+List the volatile acidity levels of the bottom 3 wines with the lowest quality ratings.,LIST
+Which are the bottom 4 nationalities in terms of the average agility of their players?,LIST
+Which company received the most 5-star reviews?,TEXT
+Who is the author of the post with the most words?,TEXT
+Name the 6 years with the most number of unique incident categories.,LIST
+List the top 5 recorded maximum temperatures.,LIST
+What type of room is the most expensive property?,TEXT
+What are the top 2 highest monthly incomes of the customers?,LIST
+List the top 4 urban/rural categories (using NCHS codes) with the greatest number of respondents.,LIST
+Is there any entry posted on a weekend?,BOOLEAN
+How many athletes participated in the year with the most participants?,NUMERIC
+How many purchases were made in Yangon city?,NUMERIC
+Identify the three highest Ladder scores from countries in Western Europe that have a Generosity score above 0.2 and a Social support score above 0.7.,LIST
+What is the quality rating of the wine with the highest alcohol content?,NUMERIC
+What is the average rating for Disneyland_HongKong?,NUMERIC
+Are all the reviews from Australia positive (rating > 3)?,BOOLEAN
+What is the product line of the purchase with the highest total cost?,TEXT
+Is there a talk by 'Elon Musk'?,BOOLEAN
+What are the top 5 most popular scores?,LIST
+Does the song with the highest energy also have the highest popularity?,BOOLEAN
+What is the bank for the company with the highest default amount?,TEXT
+Is the borrower with the highest loan amount also the one with the longest loan duration?,BOOLEAN
+Are there any animals with feathers in the dataset?,BOOLEAN
+Are there any reflections categorized as 'affection'?,BOOLEAN
+Is there a listing with a review score rating of 100?,BOOLEAN
+What are the top 4 schools among students with absences above 10?,LIST
+Who are the artists of the bottom 5 ranked songs?,LIST
+What are the ages of the 3 oldest customers?,LIST
+Do all students who have both parents at home (Pstatus = 'T') have more than 3 free time after school (freetime > 3)?,BOOLEAN
+What are the times the two most common descriptions are repeated?,LIST
+What is the length of the longest post (based on the number of words)?,NUMERIC
+Who are the authors of the top 3 most retweeted posts?,LIST
+What is the most common host location?,TEXT
+"What are the top 4 age ranges ('30-50', '18-30', '0-18', '50+') with the highest number of survivors?",LIST
+What's the maximum age of the passengers?,NUMERIC
+What are the 4 highest resting blood pressures?,LIST
+What is the highest glucose level recorded in the dataset?,NUMERIC
+What are the top 3 artists who released songs with the longest durations?,LIST
+What is the most common position of players in the dataset?,TEXT
+How many unique occupations are there in the dataset?,NUMERIC
+Does the oldest borrower also have the highest loan amount?,BOOLEAN
+Is it true that the oldest company (based on approval year) is from an urban (UrbanRural=1) area?,BOOLEAN
+What are the 5 lowest number of minimum nights required?,LIST
+How many respondents are from the region adjacent to the South Atlantic Ocean?,NUMERIC
+What is the description of the item with the highest quantity ordered?,TEXT
+How many unique countries gave 'Wise' a rating of 5?,NUMERIC
+Is there a non-self-made billionaire in the top 5 ranks?,BOOLEAN
+How many properties have received the worst possible (0-5) review score for communication?,NUMERIC
+How many unique destinations are there in the dataset?,NUMERIC
+Are there any respondents who say they didn't complete primary education?,BOOLEAN
+Are there any tweets from 'Eastern Time (US & Canada)' timezone with positive sentiment?,BOOLEAN
+What is the most common class type?,NUMERIC
+Are there any posts that do not contain any links?,BOOLEAN
+What is the location of the incident with the highest number of onboard occupants?,TEXT
+Is there a car model named 'Golf' listed?,BOOLEAN
+What keyword has the highest average monthly searches?,TEXT
+What is the product pitched to the customer with ID 200001?,TEXT
+Are there cars with a 'Manual' shift?,BOOLEAN
+What are the 4 least common occupations?,LIST
+What are the 3 most common countries? If two or more have the same number order them alphabetically.,LIST
+What is the diabetes outcome for the person with the lowest blood pressure?,NUMERIC
+What is the age of the youngest billionaire?,NUMERIC
+Mention the 2 most common weekdays for complaints.,LIST
+What are the 3 shortest tenures?,LIST
+What is the average age of people who smoke?,NUMERIC
+List the 3 highest retweet counts in the dataset.,LIST
+List the number of keywords in the bottom 3 articles with the shortest headlines.,LIST
+What is the average number of legs?,NUMERIC
+What are the 6 longest tenures?,LIST
+Which 5 states have the most number of job listings?,LIST
+How many unique days had solar radiation measurements?,NUMERIC
+What's the most common programming language used on a regular basis?,TEXT
+On which weekday did the highest temperature ever occur?,TEXT
+Are there patients without heart disease?,BOOLEAN
+Does any URL have a competition level of 'Low'?,BOOLEAN
+What are the bottom 5 unique ratings given to 'N26'?,LIST
+How many unique 'work_type' categories are there in the dataset?,NUMERIC
+How many unique branches are there in the dataset?,NUMERIC
+Were there any trips that cost more than $100 in total?,BOOLEAN
+Are there any tweets with more than 10 retweets?,BOOLEAN
+Is there any trip with more than 6 passengers?,BOOLEAN
+Which 6 days of the year (numbered from 1 to 365/366) had the highest average temperatures?,LIST
+How many different police districts are there in the dataset?,NUMERIC
+What's the gender of the billionaire with the highest philanthropy score?,TEXT
+What is the highest customer age in the dataset?,NUMERIC
+What are the top 2 work types among people who have never married?,LIST
+What are the 5 least common food groups?,LIST
+Is there anyone who has zero pregnancies and is diabetic?,BOOLEAN
+In which month was the most popular song released?,NUMERIC
+What's the highest price a car is listed for?,NUMERIC
+Identify the top 2 items sold on weekends. If a tie then sort alphabetical.,LIST
+What's the average Perceptions of corruption score among the countries in Sub-Saharan Africa with a Ladder score below 5 and a Social support score below 0.5?,NUMERIC
+Is the song with the highest rank from 1965 by the Beatles?,BOOLEAN
+What are the top 3 author handlers with the most tweets?,LIST
+Which destination has the highest longitude?,TEXT
+Does the borrower with the maximum number of existing loans also have the highest loan amount?,BOOLEAN
+Are there cars associated with the dealer 'Autos Raymara'?,BOOLEAN
+What are the top 4 ages of people who have the same race as their partner?,LIST
+What are the bottom 2 branches in terms of average rating?,LIST
+What are the top 5 special defense stats in the dataset?,LIST
+Which region has the highest number of countries with a Ladder score above 7 and a Generosity score above 0.2?,TEXT
+Did any respondent place themselves at the extreme right of the Left-Right economic values axis?,BOOLEAN
+What is the host response time for the property with the highest number of bedrooms?,TEXT
+List the unit prices of the bottom 3 purchases with the lowest total cost.,LIST
+Which are the highest 3 satisfaction levels among employees who left?,LIST
+What are the top 3 most common chest pain types?,LIST
+What's the least popular item bought during weekdays?,TEXT
+What is the profession with the highest number of records (n)?,TEXT
+Is the city with the most billionaires in the United States?,BOOLEAN
+How many billionaires are there from the 'Technology' category?,NUMERIC
+What's the highest number of occupants recorded in an incident?,NUMERIC
+How many unique designations are there in the dataset?,NUMERIC
+Which country made the most transactions?,TEXT
+Are there any transactions recorded in the evening on weekends?,BOOLEAN
+How many unique job titles are represented in the dataset?,NUMERIC
+Which are the 4 destinations with the lowest average count?,LIST
+Which 6 Pokémon from the second generation have the highest attack stats?,LIST
+What is the most common resolution for incidents reported online?,TEXT
+"Is there any country with a Ladder score above 7.5, a Generosity score above 0.2, and a Social support score above 0.7?",BOOLEAN
+List 2 events with the most number of talks.,LIST
+Is every passenger's name unique?,BOOLEAN
+What are the four years with more English language movies from the USA?,LIST
+What are the top 3 entity names with the highest weights?,LIST
+What is the reviewer location with the highest average rating? If there is a tie then pick the first one alphabetically,TEXT
+Which event has the highest average views?,TEXT
+"On average, how many claims do the patents have?",NUMERIC
+List the material types of the top 5 articles with the most number of keywords.,LIST
+List the material types of the bottom 2 articles with the shortest headlines that are not videos or slides.,LIST
+Are there foods that do not contain protein?,BOOLEAN
+Who is the customer with the most recent purchase?,NUMERIC
+What's the most common salary level among employees?,TEXT
+What are the top 3 most common positions on the Left-Right economic values axis?,LIST
+What's the highest number of projects for a given employee?,NUMERIC
+What is the location of the roller coaster with the highest number of inversions?,TEXT
+Did any children below the age of 18 survive?,BOOLEAN
+On which part of the day are most entries posted?,TEXT
+Do the majority of respondents have a height greater than 170 cm?,BOOLEAN
+Do all hosts verify their identity?,BOOLEAN
+How many unique job titles are listed?,NUMERIC
+What's the most frequent eye color?,TEXT
+What are the 2 least common ratings?,LIST
+What is the most common incident category?,TEXT
+Which are the 2 most preferred room types?,LIST
+Is there any country with a Social support score below 0.5?,BOOLEAN
+Does the article with the longest headline contain the keyword 'United States Politics and Government'?,BOOLEAN
+How many trips took place in the airport area?,NUMERIC
+What are the top 4 tweet IDs with the lowest sentiment confidence?,LIST
+Is the average age of the respondents above 30?,BOOLEAN
+What is the maximum total transaction amount recorded?,NUMERIC
+Enumerate the fixed acidity levels of the top 5 wines with the highest quality ratings.,LIST
+Are there any countries in Western Europe with a Perceptions of corruption score above 0.5?,BOOLEAN
+What is the most common first language among respondents?,TEXT
+Which are the top 3 countries with the highest average number of sentences in their reflections?,LIST
+"Are there records where the RETRINOIN_xRZI exceeds 10,000?",BOOLEAN
+Has any customer made more than 10 web purchases?,BOOLEAN
+What is the food with the least amount of total fat?,TEXT
+Name the top 3 general segments of participants.,LIST
+What are the 4 least common hair colors?,LIST
+How many unique descriptors are present in the dataset?,NUMERIC
+What are the bottom 2 recency values among our customers?,LIST
+Which class of clothing is most commonly reviewed?,TEXT
+What are the 2 least common scraping sources?,LIST
+Identify the 3 departments with the lowest average satisfaction levels.,LIST
+Which are the quality ratings of the top 5 wines with the highest density?,LIST
+Do we have any customers who are married?,BOOLEAN
+What is the maximum review ID? If there is a tie then pick the highest ID.,NUMERIC
+What are the 5 lowest minimum temperatures recorded?,LIST
+How many listings don't have a valid price?,NUMERIC
+What are the bottom 4 entity IDs in terms of page rank norm?,LIST
+What are the years of production of the top 5 songs with the longest lyrics?,LIST
+What are the 2 most common clothing IDs in the reviews? If you find a tie answer in row order.,LIST
+Identify the top 6 states with the greatest number of respondents.,LIST
+List the 4 most common industries in the dataset.,LIST
+Are there any individuals in the dataset who are above 60 years of age?,BOOLEAN
+What are the top 4 glucose levels of people who have heart diseases?,LIST
+Is the most mentioned user also the most retweeted mentioned user?,BOOLEAN
+What's the minimum Social support score among the countries?,NUMERIC
+What are the 3 longest song durations?,LIST
+What are the 4 highest maximum temperatures recorded?,LIST
+Which are the top 5 nationalities in terms of the average overall score of their players?,LIST
+List the 3 most common car colors in the dataset.,LIST
+Identify the top 4 payment types used by frequency,LIST
+Which are the top 3 most frequent income categories?,LIST
+What are the quantities of products bought in the top 4 purchases with the highest total cost?,LIST
+What is the longest length of a headline in the dataset?,NUMERIC
+Which 2 'umap_cluster' categories are the least represented?,LIST
+There were no days when the precipitation was greater than 5 inches.,BOOLEAN
+Does every roller coaster have a G-force value?,BOOLEAN
+Is there a customer with designation 'VP'?,BOOLEAN
+What are the three highest weights of athletes?,LIST
+What is the material type of the non-editorial article with the most number of keywords?,TEXT
+What is the predominant language used in titles?,TEXT
+List the top 5 most frequent complaint types.,LIST
+Is the 'USA' the most common entry in the 'Geographies' column?,BOOLEAN
+Are there any customers with a total transaction amount of zero?,BOOLEAN
+List the top four most commonly used languages in the tweets.,LIST
+What's the name of the longest song?,TEXT
+Is there a Pokémon named 'Pikachu' in the dataset?,BOOLEAN
+Identify the top 3 most common reasons for voting among respondents.,LIST
+List the 2 least common fuels used in the cars.,LIST
+What are the number of appearances of the 2 least common groups?,LIST
+"How many authors have tweets which have received more than 10,000 favourites?",NUMERIC
+Has any property been listed for more than 100 days?,BOOLEAN
+What is the most common ST slope among patients with heart disease?,TEXT
+List the year the 3 oldest companies that have job listings were founded.,LIST
+What are the top 5 ages of students who want to take higher education?,LIST
+Is there a customer with 'Large Business' as their occupation?,BOOLEAN
+Who is the athlete with the highest weight?,TEXT
+List the 2 most common types of patents in the dataset.,LIST
+What is the maximum speed (in mph) for roller coasters in the dataset?,NUMERIC
+What are the the 2 shortest songs in the dataset?,LIST
+Does the athlete with the highest height also have a medal?,BOOLEAN
+What is the average tip amount given by passengers?,NUMERIC
+Which month sees the highest number of complaints?,TEXT
+How many employees do we have in the dataset?,NUMERIC
+Which passenger class has the highest number of survivors?,NUMERIC
+What's the average age of athletes in the dataset?,NUMERIC
+Were there days in the summer where the minimum temperature dropped below 10?,BOOLEAN
+Was there a day when the minimum temperature was below zero and it didn't rain?,BOOLEAN
+What are the top 6 lowest amounts of protein found in the dataset?,LIST
+Who is the artist of the song with the highest rank?,TEXT
+What are the 6 youngest ages of participants who expected no match?,LIST
+Which are the top 2 most frequent pickup locations?,LIST
+Report the 6 highest fare amounts charged.,LIST
+Name the top 3 most common education levels.,LIST
+list the top 3 longest trip distances,LIST
+What are the top 3 months with the highest average maximum temperatures?,LIST
+Is it true that the oldest movie (based on year) in the drama genre is from the USA?,BOOLEAN
+List the top 3 items most frequently bought in the morning.,LIST
+What is the most common property type?,TEXT
+What is the most common name?,TEXT
+What are the highest 5 levels of Extraversion?,LIST
+What are the 6 highest numbers of bedrooms in properties listed?,LIST
+List the top 5 most common vote intentions among respondents.,LIST
+To which destination do we find the highest 'count' reported?,TEXT
+How many respondents placed themselves at 10 on the Progressive-Conservative economic values axis?,NUMERIC
+List the 6 highest complaint numbers from the dataset.,LIST
+What's the total number of reviews for 'Wise'?,NUMERIC
+What is the maximum number of followers an author in the dataset has?,NUMERIC
+How many unique origin names are there in the dataset?,NUMERIC
+Name the 3 happiness values for the 3 unhappiest people in the happiness scale.,LIST
+What are the 3 prices of the most expensive properties?,LIST
+Which are the highest 3 ratings given?,LIST
+Which 4 resting electrocardiographic results are least common?,LIST
+What are the 2 years with the highest incident counts.,LIST
+There are no tornadoes that resulted in more than 500 injuries.,BOOLEAN
+What are the top 3 reviewer locations with the most reviews?,LIST
+Which aircraft model was involved in the most incidents?,TEXT
+Which are the top 4 most common property types?,LIST
+How many patents are of 'utility' type?,NUMERIC
+How many roller coasters were introduced in the year 2000?,NUMERIC
+Which entity has the highest y-coordinate?,TEXT
+What's the rank of the wealthiest non-self-made billionaire?,NUMERIC
+How many days had a maximum temperature above 30 degrees?,NUMERIC
+What type of the roller coaster is the oldest in the dataset?,TEXT
+What's the most common computing platform used for data science projects?,TEXT
+What's the highest price in the dataset?,NUMERIC
+Which talk's title has the least views?,TEXT
+Is there a patent abstract that mentions 'software'?,BOOLEAN
+List the diabetes outcomes of the top 3 individuals with the highest number of pregnancies.,LIST
+Which 2 months recorded the lowest average minimum temperatures?,LIST
+Which are the 4 transaction numbers with the most items bought?,LIST
+What are the top 2 wages (in €) of players in the dataset?,LIST
+What are the lowest 4 rankings associated with the keyword 'no code data science'?,LIST
+Name the lowest 2 transaction numbers where purchases were made in the morning.,LIST
+Which are the customer types of the top 5 purchases with the highest total cost?,LIST
+What are the dates of the top 5 highest recorded precipitation events?,TEXT
+What are the bottom 2 entities in terms of page rank norm?,LIST
+Which 2 origins have the lowest non-null average longitude values?,LIST
+List the 6 highest sentiment confidence values.,LIST
+Is there any tweet in the dataset that has more replies<gx:number> than retweets<gx:number>?,BOOLEAN
+What are the descriptions of the 2 items with the lowest quantities ordered? If there is a tie then solve it with the alphabetical order of descriptions.,LIST
+What's the total worth of billionaires in the 'Automotive' category?,NUMERIC
+What are the 3 departments with more 'medium' salary levels?,LIST
+What are the retweet counts of the 4 least favorited posts?,LIST
+Name the top 4 departments with the most employees.,LIST
+How many entries were posted in the morning?,NUMERIC
+"What is the average duration for movies in the drama genre, from the USA, in English?",NUMERIC
+Is there an author who received no retweets for any of their posts?,BOOLEAN
+What's the name of the song with the most energy?,TEXT
+Which 2 roller coasters have the highest number of inversions?,TEXT
+Is the average level of Openness to Change higher than the average level of Hedonism?,BOOLEAN
+How many incidents resulted in non-zero fatalities?,NUMERIC
+What are the names of the top 3 athletes with the highest weights?,TEXT
+Are there destinations with the name 'Baldwin'?,BOOLEAN
+Does the author with the longest name post mainly original content?,BOOLEAN
+Is there any purchase with a total cost above 1000?,BOOLEAN
+Which 5 car makes are the most prevalent?,LIST
+Which gender has the most reflections categorized as 'affection'?,TEXT
+How many unique artists are there in the dataset?,NUMERIC
+What are the bottom 3 author names in terms of tweet count?,LIST
+What are the 2 most common types of properties?.,LIST
+What is the minimum total cost of a purchase in the dataset?,NUMERIC
+What are the 6 highest default amounts among companies in the state of NY?,LIST
+Does any patient have a resting blood pressure above 200?,BOOLEAN
+Does everyone have normal resting electrocardiographic results?,BOOLEAN
+What's the maximum age among the respondents who prefer not to disclose their gender?,NUMERIC
+What is the average incident count per year?,NUMERIC
+list the 2 most frequent store and forward flags.,LIST
+There are no tornadoes that resulted in more than 100 fatalities.,BOOLEAN
+What are the top 5 tweet IDs in terms of retweet count?,LIST
+What's the maximum Generosity score among the countries?,NUMERIC
+What is the school of the student with the highest number of absences?,TEXT
+What are the bottom 3 retweet counts of the tweets?,LIST
+What is the most common nationality in the dataset?,TEXT
+"Does the dataset include customers with a credit limit exceeding $50,000?",BOOLEAN
+Are there any customers who are senior citizens and have dependents?,BOOLEAN
+Enumerate the top 6 most represented age groups among the respondents.,LIST
+Is the highest alcohol content wine also the one with the highest quality rating?,BOOLEAN
+What is the profession with the lowest level of Hedonism?,TEXT
+Specify the bottom 2 average monthly searches for URLs with the highest rankings.,LIST
+Name the top 2 primary categories that have the most Pokémon.,LIST
+Are all satisfaction levels above 0.5?,BOOLEAN
+Any property with more than 10 bedrooms?,BOOLEAN
+Is the person with the highest net worth self-made?,BOOLEAN
+What are the 2 departments with the lowest average monthly hours worked?,LIST
+What is the most common author name?,TEXT
+Which 'MERCADO' category is the least common in the dataset?,TEXT
+Identify the top 3 foods with the least amount of sugar.,LIST
+What are the names of the top 2 athletes who participated in the most number of games?,TEXT
+In which city did the athlete with the highest height participate?,TEXT
+What's the maximum popularity score in the dataset?,NUMERIC
+What is the gender of the youngest participant in the dataset?,TEXT
+What is the deepest recorded snow depth in inches?,NUMERIC
+"On average, what's the minimum temperature during winters?",NUMERIC
+Are there players who have a greater overall score than their potential score?,BOOLEAN
+What is the latest year for English language movies from the USA in the dataset?,NUMERIC
+What is the maximum quantity of products bought in a single purchase?,NUMERIC
+What's the total number of unique agencies handling complaints?,NUMERIC
+What are the top 5 entity IDs in terms of weight?,LIST
+What are the 3 highest recorded precipitation events in inches?,LIST
+How many unique 'race' categories are there in the dataset?,NUMERIC
+What's the most common contract type?,TEXT
+What is the average G-force across all roller coasters in the dataset?,NUMERIC
+What is the maximum fare amount charged for a trip?,NUMERIC
+What is the highest value (in €) of a player in the dataset?,NUMERIC
+What are the 5 most common sub groups?,LIST
+What are the top 3 sectors among companies with a franchise code of 1?,LIST
+Are there titles with more than 100 characters?,BOOLEAN
+What is the class type of the animals with the most legs?,NUMERIC
+What is the most common attrition flag value?,NUMERIC
+Which are the 4 keywords associated with the URLs of lowest rankings?,LIST
+What is the most common level of education among the customers?,TEXT
+Whhat are the top 6 last evaluation scores?,LIST
+What is the competition level for the URL with the highest ranking?,TEXT
+What is the branch with the lowest average rating?,TEXT
+Name the 2 month names which appear less in the dataset.,LIST
+What are the 5 highest total charges?,LIST
+What are the top 6 number of fatalities caused by tornadoes in the dataset?,LIST
+Were there any female passengers in the 3rd class who survived?,BOOLEAN
+What is the quality rating of the wine with the highest pH level?,NUMERIC
+Which department has the most reviews?,TEXT
+What are the top 5 most common team names in the dataset?,TEXT
+What is the average Extraversion level for the profession with the highest number of records (n)?,NUMERIC
+What is the highest recorded precipitation in inches?,NUMERIC
+What are the top 3 reasons for choosing a school among students who want to take higher education?,LIST
+What's the most common marital status among the employees?,TEXT
+On which date was the highest precipitation recorded?,TEXT
+Enumerate the quality ratings of the bottom 2 wines with the lowest residual sugar.,LIST
+List the 2 least common graphext clusters among the patents. If there is a tie go by reverse alphabetical order,LIST
+List the top six numbers of retweets.,LIST
+What is the minimum average monthly searches in the dataset?,NUMERIC
+Which payment type is the most common in the dataset?,NUMERIC
+Which 2 countries made the least transactions?,LIST
+Do all participants recommend Python as the first programming language?,BOOLEAN
+What are the top 3 satisfaction levels?,LIST
+What is the least common resting electrocardiographic result?,TEXT
+Are there talks available in more than 10 languages?,BOOLEAN
+Which day of the week has the highest number of incidents?,TEXT
+What are the top 5 magnitudes of tornadoes in the dataset?,LIST
+How many players have the position 'ST'?,NUMERIC
+What are the 4 most common cities of participation?,TEXT
+What are the 5 highest amount of pictures associated?,LIST
+How many times has the most mentioned user been mentioned?,NUMERIC
+Are there more than 20 unique clothing items in the dataset?,BOOLEAN
+What are the oldest 3 ages among the survivors?,LIST
+How many unique artists are there in the dataset?,NUMERIC
+Are there any listings without a specified room type?,BOOLEAN
+What is the most common purpose of loans?,TEXT
+Does any article contain more than 10 keywords?,BOOLEAN
+What are the top 5 approval years for companies in the retail sector?,LIST
+Are there any foods with zero calories?,BOOLEAN
+Which entity has the highest page rank norm?,TEXT
+Rank the highest 3 y values in the dataset.,LIST
+"Are there records with RETRINOIN_WwQk less than 5,000?",BOOLEAN
+List the top 2 final worth values of billionaires in the 'Automotive' category.,LIST
+Which marital status has the most reflections on 'bonding'?,TEXT
+"On weekdays, what's the most commonly bought item?",TEXT
+What's the average song duration in the dataset?,NUMERIC
+What are the 3 maximum numbers of existing loans among borrowers?,LIST
+Have there been any incidents where the cause was related to the undercarriage of the aircraft?,BOOLEAN
+What types of posts are the 6 most common in the dataset?,LIST
+Do we have any respondents in the dataset who didn't participate in the 2016 Presidential election (four years ago) but intend to do so in the upcoming election?,BOOLEAN
+Identify the 4 highest numbers of total onboard occupants in incidents.,LIST
+What's the average number of views for the talks?,NUMERIC
+From which origin do we have the highest 'count' recorded?,UNKNOWN
+In which season do we find the highest average solar radiation?,TEXT
+Name the introduction years of the 6 oldest roller coasters in the dataset.,LIST
+Who are the authors of the 4 shortest posts (based on the number of words)?,LIST
+What is the standard deviation of maximum heart rate among the patients?,NUMERIC
+What are the 6 lowest review scores given because of locations?,LIST
+Which property has the highest price?,TEXT
+Has the author with the highest number of followers ever been verified?,BOOLEAN
+On which date was the deepest snow depth recorded?,TEXT
+List the 4 categories with the fewest billionaires.,LIST
+Enumerate the top 4 most common positions on the Progressive-Conservative economic values axis.,LIST
+List the average salaries of the 6 most recent companies.,LIST
+What is the most commonly achieved educational level among the respondents?,TEXT
+How many unique user timezones are there in the dataset?,NUMERIC
+Which country has the second highest number of participants?,TEXT
+What are the top 4 maximum gross annual salaries?,LIST
+What is the maximum number of reviews a property has received?,NUMERIC
+Are all the tweets in English?,BOOLEAN
+Which are the 2 lowest values of host response rates?,LIST
+What are the word counts of the 3 longest posts?,LIST
+What is the title of the song with the lowest rank?,TEXT
+Are there incidents where the aircraft was involved in a collision?,BOOLEAN
+What are the 4 items that were bought two times in the evening?,LIST
+"What's the most common age range among passengers: (0-18, 18-30, 30-50, 50+)?",TEXT
+What's the maximum duration of a talk (in seconds)?,NUMERIC
+Which author has the most tweets in the dataset?,NUMERIC
+"For the 2 employees with the top satisfaction levels who belong to the sales department, what are their salary levels?",LIST
+What are the top five most frequently mentioned names in the tweets?,LIST
+What's the name of the athlete who participated in the most number of games?,TEXT
+Does the person with the highest glucose level also have diabetes?,BOOLEAN
+Provide a list with the median number of claims for the B2 and S1 kinds separately.,LIST
+Are there songs without lyrics?,BOOLEAN
+Which speaker's talk has the most comments?,TEXT
+What is the most common rating given by reviewers?,NUMERIC
+On what date was the highest pressure ever recorded?,TEXT
+What's the most common type of property listed?,TEXT
+In which region are the majority of countries with a Perceptions of corruption score below 0.5 located?,TEXT
+What is the gender of the person with the lowest glucose level?,TEXT
+What are the least common 3 numbers of legs that animals have?,LIST
+Which 6 destination IDs have the highest average counts?,LIST
+What are the 2 most common types of contract?,LIST
+What is the most common phase of aircraft during incidents?,TEXT
+What's the longest tenure?,NUMERIC
+Which vendor has the most trips recorded?,NUMERIC
+What are the highest 5 review IDs in terms of rating? If you find a tie then keep the highest IDs.,LIST
+Do all items have transactions recorded on weekdays?,BOOLEAN
+Enumerate the 3 URLs with the highest ranking.,LIST
+How many unique types of animals are there?,NUMERIC
+Which company received the lowest rating?,TEXT
+What is the most common room type in the listings?,TEXT
+What are the top 3 most common internet services?,LIST
+Report the top 4 age ranges of participants by frequency,LIST
+Report the 5 most common sizes of the company where participants work.,LIST
+What is the name of the author with the most retweeted single tweet?,TEXT
+How many complaints have been made in Queens?,NUMERIC
+What are the highest three numbers of followers count present in the dataset?,LIST
+Are there any entities with a weight greater than 500?,BOOLEAN
+How many people in the dataset have a stroke?,NUMERIC
+List the bottom 2 competition levels of URLs with ranking better than 5.,LIST
+What profession has the highest level of Conscientiousness?,TEXT
+List the top 5 professions with the highest Conversation levels.,LIST
+What are the top 3 professions with the highest Openness?,LIST
+What's the country of origin of the oldest billionaire?,TEXT
+Which property has the largest surface area?,TEXT
+Does the athlete with the highest weight also participate in the sport with the most athletes?,BOOLEAN
+What is the diabetes outcome for the person with the highest insulin level?,NUMERIC
+Which are the top 4 fares paid by survivors?,LIST
+There were no days when the snow depth was more than 10 inches.,BOOLEAN
+Which customer has the highest monthly charge?,TEXT
+What is the most common material amongst articles with the least number of keywords?,TEXT
+What is the average age of students who want to take higher education (higher = 'yes')?,NUMERIC
+Are there any rental properties that can accommodate more than 10 guests?,BOOLEAN
+List the 3 company sizes with the least number of job listings.,LIST
+Are there any hosts who have listed more than 10 properties?,BOOLEAN
+In which year was the song with the highest rank produced?,NUMERIC
+Provide the gross incomes of the bottom 2 purchases with the lowest total cost.,LIST
+What are the lowest 4 review IDs in terms of rating? If there are more than four with the same rating keep the lowest IDs,LIST
+Which region accounts for the most countries with a Generosity score above 0.2?,TEXT
+How many songs were produced in 1965?,NUMERIC
+What is the count of respondents who are most likely to vote for Biden in the upcoming day of the election?,NUMERIC
+"Are all companies with a default amount greater than $250,000 in the food sector?",BOOLEAN
+What are the top 3 animal names with the most legs? If there are more than two with the lowest number go with alphabetical order,LIST
+Which are the top 4 states with the most tornado-related fatalities? If you find a tie select alphabetically.,TEXT
+Name the bottom 2 professions in terms of Self-enhancement.,LIST
+What are the names of the top 3 fastest roller coasters?,TEXT
+Is there any Pokémon with a speed greater than 150?,BOOLEAN
+In which season was the entry with the highest score posted?,TEXT
+Has the author ever been retweeted?,BOOLEAN
+List the top 3 countries with the most billionaires.,LIST
+What is the quality rating of the wine with the lowest volatile acidity?,NUMERIC
+What are the 4 most common duration of pitch?,LIST
+What are the 6 highest ages of people who have never married?,LIST
+Do any reviews originate from 'AO'?,BOOLEAN
+Do we have respondents who have shifted their voting preference from the 2016 election (four years ago) to the upcoming one?,BOOLEAN
+What are the top 3 most common education levels among the customers?,LIST
+Who are the top 4 authors with the most favourites?,LIST
+Which 3 incident years have the lowest number of online filed reports? If two have the same number choose the latest year,LIST
+What are the dates of the top 4 highest maximum temperatures recorded?,TEXT
+What are the word counts for the 6 shortest posts?,LIST
+Name the 2 least frequent descriptors for complaints by inverse alphabetical order.,LIST
+How many unique schools are there in the dataset?,NUMERIC
+What is the most common work type among stroke patients?,TEXT
+What are the alcohol contents of the top 4 wines with the highest quality ratings?,LIST
+What are the top 3 work types among people with heart diseases?,LIST
+List the highest 6 final worth values of billionaires in the 'Technology' category.,LIST
+Which salary level has the least number of employees who had an accident at work?,TEXT
+How many unique speakers are there in the dataset?,NUMERIC
+What is the most common reviewer location?,TEXT
+Does every reviewer location have at least one review with a rating of 5?,BOOLEAN
+What is the highest rating received?,NUMERIC
+What is the average amount of total fat (in grams) across all foods?,NUMERIC
+Provide the bottom 4 seasons in terms of entry count.,LIST
+How many unique locations are listed by the hosts?,NUMERIC
+Are there any customers in the dataset who are inactive for more than 12 months?,BOOLEAN
+What are the three most common incident descriptions?,LIST
+What are the 2 most common values for recommendation indicator?,LIST
+What's the highest number of claims a patent has?,NUMERIC
+List the 3 patents (by ID) with the most number of claims.,LIST
+Which borough has the most complaints?,TEXT
+Is there a job listing for a 'Data Engineer' role?,BOOLEAN
+Did all the trips use a payment type of either 1 or 2?,BOOLEAN
+Enumerate the top 3 most common party identifications among respondents.,LIST
+What are the 5 numbers of guests accommodated by the properties that can accommodate the most guests?,LIST
+What is the title of the top song produced in the earliest year?,TEXT
+Are there any complaints made in Brooklyn?,BOOLEAN
+What is the name of the listing with the most bedrooms?,TEXT
+Who are the 6 customers with the highest total transaction amount?,LIST
+Which state has experienced the most tornadoes?,TEXT
+What is the most common drop-off location?,NUMERIC
+What is the most common reason for voting given by respondents?,TEXT
+What are the four most commonly ordered quantities?,LIST
+Is it true that the youngest participant has met their match?,BOOLEAN
+List the material types of the bottom 4 articles with the least number of keywords.,LIST
+Are there records where the solar radiation exceeds 10 but the maximum temperature was below 20?,BOOLEAN
+What are the ranks of the 2 songs produced in the earliest year?,LIST
+Are all products recommended?,BOOLEAN
+What is the highest price per night for a rental property?,NUMERIC
+What are the top 3 jobs of borrowers with the highest loan amount?,LIST
+What are the top 2 genres among English language movies from the USA with a metascore greater than 90?,LIST
+What is the least common chest pain type among male patients?,TEXT
+Are there any URLs with an average monthly searches above 1000?,BOOLEAN
+What are the top 4 entities with the highest x-coordinates?,LIST
+List the diabetes outcomes of the top 5 individuals with the highest insulin levels.,LIST
+List the top 3 neighbourhoods with the most listings.,LIST
+Who are the 3 customers with the highest income?,LIST
+Which dealer has the car with the highest price listed?,TEXT
+What are the top 3 waves among people who got a match?,LIST
+Do all smokers have hypertension?,BOOLEAN
+How many wines have free sulfur dioxide above 50 mg/dm^3?,NUMERIC
+What's the most common education level among our customers?,TEXT
+"Are there any job positions available in 'New York, NY'?",BOOLEAN
+Are there any foods that contain no fat at all?,BOOLEAN
+What are the 4 latest release years in the dataset?,LIST
+What primary type is the most common among legendary Pokémon?,TEXT
+Are there any players who joined their current club before they were 18 years old?,BOOLEAN
+Do all people who got a match have the same race as their partner?,BOOLEAN
+Is it true that the student with the highest number of absences is from a rural area?,BOOLEAN
+Which host verification method is the least used?,TEXT
+Which 'ANOS2' category has the most number of respondents?,TEXT
+In which event was the longest talk held?,TEXT
+What are the top 4 loan durations in the dataset?,LIST
+List the top 3 most common areas of knowledge.,LIST
+Identify the 5 highest yearly compensations.,LIST
+List the 3 highest ages in the dataset.,LIST
+Are all students who are in a romantic relationship older than 17?,BOOLEAN
+List the 2 most common host verification methods.,LIST
+"Among the employees who have had a work accident in sales, what's the most common salary level?",TEXT
+Are all the unit prices greater than 0?,BOOLEAN
+What's the average Ladder score among the countries in Western Europe with a Generosity score above 0.2 and a Social support score above 0.7?,NUMERIC
+Are all properties in the dataset located in the same neighbourhood?,BOOLEAN
+Who is the customer with the highest income?,NUMERIC
+How many unique aircraft models are in the dataset?,NUMERIC
+Is there a rental property that has received a perfect review score?,BOOLEAN
+"Among the employees who have left the company in sales, what's the most common salary level?",TEXT
+From which timezone is the tweet with the highest sentiment confidence?,TEXT
+What is the largest total revolving balance in the dataset?,NUMERIC
+List the 3 most common negative reasons in the dataset.,TEXT
+Are there any Pokémon with a total stat greater than 700?,BOOLEAN
+Are there more single individuals than married ones in the dataset?,BOOLEAN
+How many unique departments are there?,NUMERIC
+What are the bottom 4 tweet IDs in terms of favorite count?,LIST
+How many unique languages are there in the dataset for movies from the USA?,NUMERIC
+How many unique reflection periods are there?,NUMERIC
+Which division is most commonly mentioned in the reviews?,TEXT
+State the 3 lowest unique complaint keys.,LIST
+Does the oldest billionaire have a philanthropy score of 5?,BOOLEAN
+Which are the bottom 4 countries in terms of review count? If two or more have the same number order them alphabetically.,LIST
+How many articles were published on '2021-01-02'?,NUMERIC
+What's the median age of the respondents?,NUMERIC
+What are the heights (in ft) of the top 4 tallest roller coasters?,LIST
+How many unique items are there in the dataset?,NUMERIC
+What are the 4 highest unique number of bedrooms listed?,LIST
+Does the borrower with the longest loan duration also have the maximum number of existing loans?,BOOLEAN
+List the 4 most common predicted categories in the dataset.,LIST
+What is the most common mother's job among students who want to take higher education?,TEXT
+Enumerate the highest 4 unique weight values in the dataset.,LIST
+What's the rank of the song with the longest lyrics?,NUMERIC
+What are the three most common group name lengths?,LIST
+List the top 3 scores in the dataset.,LIST
+Does the profession with the lowest Emotional_Range also have the lowest level of Conversation?,BOOLEAN
+What is the occupation of the customer with ID 200000?,TEXT
+How many unique states are represented in the dataset?,NUMERIC
+List the 6 lowest review scores for communication.,LIST
+Enumerate the 2 most common professions among the respondents. If two or more have the same number sort them out by alphabetical order.,LIST
+What is the material type of the article with the shortest headline that is not news or video?,TEXT
+Who are the artists of the top 5 ranked songs?,LIST
+What are the lowest 2 satisfaction levels among the employees who have not had a work accident?,LIST
+What is the average gross annual salary?,NUMERIC
+list the 6 lowest total stats of non-legendary Pokémon.,LIST
+Which state has the most number of job listings?,TEXT
+What are the 3 highest latitude values for destinations?,LIST
+What is the race of the participant with the highest number of expected matches?,TEXT
+How many students have their mother's education (Medu) level above 3?,NUMERIC
+Which department has the highest number of employees?,TEXT
+How many entities have a community identifier of 16744206?,NUMERIC
+What are the bottom 5 potential scores in the dataset?,LIST
+"On average, what's the RETRINOIN value for male respondents?",NUMERIC
+What are the 5 most common countries among English language movies with a year earlier than 2000?,LIST
+Are there any verified users who have tweeted in a language other than English?,BOOLEAN
+What's the most common education level among our employees?,TEXT
+What are the 2 most common localities for properties listed?,LIST
+What is the minimum volatile acidity level in the dataset?,NUMERIC
+How many unique communities are there?,NUMERIC
+What are the 2 least common pitched products?,LIST
+List the 2 countries with the least number of billionaires. If there are more than two with the same number take the first two alphabetically.,LIST
+Which are the three lowest Perceptions of corruption scores in Sub-Saharan Africa?,LIST
+"Among those who survived, which fare range was the most common: (0-50, 50-100, 100-150, 150+)?",TEXT
+List the 2 airlines with the least number of tweets in the dataset.,LIST
+What are the names of the top 3 most popular songs?,TEXT
+Is there any wine with a quality rating of 10?,BOOLEAN
+What are the 2 lowest values for sentiment confidence?,LIST
+Is there a car version that mentions 'BMW'?,BOOLEAN
+Are there any customers with no internet service?,BOOLEAN
+What's the sport of the athlete with the most medals?,TEXT
+Which airline has the highest average sentiment confidence?,TEXT
+What are the 3 highest disbursement gross for companies with a franchise code of 1?,LIST
+List the payment methods of the top 3 purchases with the highest total cost.,LIST
+What is the smoking status of the youngest person in the dataset?,TEXT
+Enumerate the 2 most common likelihood values among the respondents.,LIST
+Name the lowest 6 levels of Self-transcendence.,LIST
+"Could you list the 3 fare ranges present in the dataset with the least survivors: (0-50, 50-100, 100-150, 150+)?",LIST
+On which date was the highest maximum temperature recorded?,TEXT
+Did the oldest roller coaster in the dataset still operate?,BOOLEAN
+Is there a negative sentiment tweet from 'United' airline?,BOOLEAN
+What are the most common 4 numbers of legs that animals have?,LIST
+How many foods have a sodium content of more than 1 gram?,NUMERIC
+What are the 2 highest numbers of retweets a tweet in the dataset has?,LIST
+List 2 genders with the most number of reflections.,LIST
+What are the bottom four numbers of favorites count?,LIST
+Are there any missing customer IDs?,BOOLEAN
+How many unique URLs are in the dataset?,NUMERIC
+In which month do most tornadoes occur?,NUMERIC
+Which are the top 3 sectors with the most job listings?,LIST
+How many companies have a franchise code of 1?,NUMERIC
+Is there any customer with a PhD education level?,BOOLEAN
+Is the song with the highest rank from 1965?,BOOLEAN
+How many unique material types are there in the dataset?,NUMERIC
+What are the top 6 favorite counts of the tweets?,LIST
+List the 4 cities where the four youngest billionaires live.,LIST
+Are there any players whose preferred foot is left and are from a nationality that starts with 'B'?,BOOLEAN
+What are the 4 most common years of participation?,LIST
+"Which type of tweet (e.g., original, retweet, quote) is most common in the dataset?",TEXT
+What are the least common 3 class types with the least animals?,LIST
+What's the highest number of positive feedback received for a review?,NUMERIC
+How many unique authors are in the dataset?,NUMERIC
+What is the name of the first animal with 8 legs?,TEXT
+Is the average rating for 'Wise' in 'GB' above 4?,BOOLEAN
+What are the dates of the top 2 deepest snow depth recorded?,TEXT
+What are the lengths of the top 5 most common sub group names?,LIST
+What keyword is associated with the URL with the lowest ranking?,TEXT
+What are the invoice numbers of the top 5 transactions with the highest quantities ordered?,LIST
+What are the top 3 numbers of followers in the dataset?,LIST
+List the quality ratings of the top 3 wines with the highest alcohol content.,LIST
+Which 'umap_cluster' is the most dominant in the dataset?,TEXT
+Which are the top 5 states with the highest average tornado magnitude?,TEXT
+List the top 2 most common sources of wealth for billionaires.,LIST
+Does anyone have a Diabetes Pedigree Function score above 2.5?,BOOLEAN
+What are the top 2 most common Work Accident statuses among our employees?,LIST
+How many retweets does the most retweeted tweet have?,NUMERIC
+Which Pokémon has the highest special attack?,TEXT
+What is the most common credit history category for borrowers?,TEXT
+From which sector is the job listing with the highest salary?,TEXT
+Have any of the tweets been favorited more than 50000 times?,BOOLEAN
+What are the 2 numbers of reviews received by the 2 most reviewed properties?,LIST
+What is the most common race among participants who got a match?,TEXT
+Do all patients experience exercise-induced angina?,BOOLEAN
+Were there any passengers who paid a fare of more than $500?,BOOLEAN
+What are the top 6 unique host locations with the most listings?,LIST
+Are there any domesticated animals in the dataset?,BOOLEAN
+What is the maximum age of patients in the dataset?,NUMERIC
+Name the top 3 passenger classes by survival rate.,LIST
+Is it true that the oldest person in the dataset has a stroke?,BOOLEAN
+List the bottom 4 Emotional_Range values.,LIST
+How many unique respondents belong to the ESTE NUTS1 region?,NUMERIC
+Which food has the highest amount of protein?,TEXT
+What are the bottom 4 class types with the least combined total legs?,LIST
+Is the artist of the song with the highest rank the same as the artist of the song with the lowest rank?,BOOLEAN
+Name the top 2 most purchased during the afternoon.,LIST
+What are the 3 most common marital statuses among our customers?,LIST
+What is the average age of the respondents?,NUMERIC
+What is the longest loan duration in the dataset?,NUMERIC
+List the 6 highest power values.,LIST
+What is the wave of the participant with the youngest age?,NUMERIC
+Which are the bottom 2 states in terms of the average tornado path length?,TEXT
+How many job listings are there from 'Government' type of ownership?,NUMERIC
+Which are the top 3 airlines with the highest average sentiment confidence?,LIST
+How many foods have more than 500 kcal?,NUMERIC
+What is the most common genre among English language movies from the USA with a metascore of 100?,TEXT
+How many unique teams are there in the dataset?,NUMERIC
+What is the maximum number of injuries caused by a single tornado?,NUMERIC
+Which day period has the highest number of unique transaction IDs?,TEXT
+How many unique quality ratings are there in the dataset?,NUMERIC
+What is the most common savings account status for borrowers?,TEXT
+Which 2 hours see the least complaints?,LIST
+Are there any participants who are unemployed with a bachelor's degree from Africa?,BOOLEAN
+Which geographical division has the greatest representation among the respondents? If there is a tie solve it by reverse alphabetical order. ,TEXT
+What is the most common level of studies achieved?,TEXT
+What is the longest length of a tornado path in the dataset?,NUMERIC
+Identify the 4 largest surfaces listed.,LIST
+Do any incidents reported in Police District 'Central' fall in Supervisor District 5?,BOOLEAN
+What is the tweet with the most favorites?,TEXT
+How many billionaires have a philanthropy score above 3?,NUMERIC
+How many Pokémon are there in the third generation?,NUMERIC
+Which are the top 3 organizations with the most patents? Use alphabetical order to break any ties.,LIST
+What's the highest wind speed ever recorded?,NUMERIC
+Which manufacturer has built the fastest roller coaster?,TEXT
+How many songs were released in the year with the most releases?,NUMERIC
+List the top 3 most common ages among respondents.,LIST
+What is the genre of the English language movie from the USA with the most votes?,TEXT
+How many tweets were posted in 2018?,NUMERIC
+What are the best 4 unique ratings given to 'Wise'?,LIST
+Are there any employees with more than 7 projects?,BOOLEAN
+What are the 3 lowest amounts of sugar found among the foods?,LIST
+List the G-force values of the 2 roller coasters with the highest G-force.,LIST
+What is the highest magnitude of tornado recorded in the dataset?,NUMERIC
+How many unique clusters are present in the 'umap_cluster' column?,NUMERIC
+Who are the 3 customers with the most web purchases?,LIST
+How many transactions were made in the United Kingdom?,NUMERIC
+How many unique authors are there?,NUMERIC
+What is the minimum blood pressure level recorded in the dataset?,NUMERIC
+What are the three most common heights of athletes?,LIST
+Is the URL with the lowest ranking also the one with the highest monthly searches?,BOOLEAN
+What are the 4 dates with the most reviews? Include those missing.,LIST
+All tornadoes in the dataset occurred in the 21st century.,BOOLEAN
+List the 3 longest durations properties have been listed.,LIST
+"On average, how old are the companies that have job listings?",NUMERIC
+What are the lowest 2 ratings given for Disneyland_HongKong?,LIST
+What are the top 3 most common marital statuses among our employees?,LIST
+Rank the highest 3 solar radiation measurements.,LIST
+Is the age of the reviewers above 50 years on average?,BOOLEAN
+Did any reviews receive a rating of 1?,BOOLEAN
+What are the top 4 values (in €) of players in the dataset?,LIST
+Are all people with heart diseases married?,BOOLEAN
+Who are the top three authors (by ID) with the most followers?,LIST
+Which are the 4 most reviewed categories in Department Name?,LIST
+What are the top 4 languages among movies from the USA with a duration greater than 180 minutes?,LIST
+What are the 4 highest values of host acceptance rates?,LIST
+What is the group of the food named 'Kiwi'?,TEXT
+Are all transactions IDs unique?,BOOLEAN
+What are the 2 most common districts for properties listed?,LIST
+What are the 4 most common number of bedrooms in properties?,LIST
+What are the 4 most common Positive Feedback Counts of reviewers?,LIST
+What is the highest number of absences among students?,NUMERIC
+Is there a roller coaster in the dataset that operates at a speed more than 100 mph?,BOOLEAN
+What are the top 4 mentioned names in the tweets?,LIST
+Are there any tweets with more than 10000 retweets?,BOOLEAN
+What are the 6 highest numbers of ground casualties in incidents?,LIST
+What is the average disbursement gross for companies in the retail sector?,NUMERIC
+List the three most common incident categories on Fridays.,TEXT
+What are the top 3 income values among our customers?,LIST
+Does the youngest billionaire identify as male?,BOOLEAN
+What is the maximum number of bedrooms a property has in this dataset?,NUMERIC
+What are the titles of the 3 songs with the shortest lyrics?,LIST
+Are there any individuals (non-organizations) in the dataset?,BOOLEAN
+Are there any job listings that require Python skills?,BOOLEAN
+In which date was the first most negative review (rating=1) made?,TEXT
+What type of fuel is the most common for the cars?,TEXT
+What are the top 3 highest review score ratings?,LIST
+Which is the most common vote intention among respondents?,TEXT
+What are the top 3 average monthly hours worked among the employees in the top 3 departments with the most employees?,LIST
+How many different IDs are there in the transactions that were made during the afternoon?,NUMERIC
+What are the 3 most common occupations?,LIST
+Does any employee have a satisfaction level above 0.9?,BOOLEAN
+"Are there records where the 'count' exceeds 20,000?",BOOLEAN
+Does the dataset contain any tweets that include image links?,BOOLEAN
+Is there any customer with income higher than 100000?,BOOLEAN
+What's the minimum recency of purchase among the customers?,NUMERIC
+How many animals are there with 2 legs?,NUMERIC
+List the highest 4 transaction numbers during which 'Bread' was purchased.,LIST
+What is the highest number of matches expected by any participant in the dataset?,NUMERIC
+Is there any customer with a high salary?,BOOLEAN
+How many unique Pokémon types are there in the 'type1' column?,NUMERIC
+What is the diabetes outcome for the person with the lowest glucose level?,NUMERIC
+What are the top 3 Generosity scores among the countries in Western Europe?,LIST
+List the material types of the top 3 articles with the longest headlines.,LIST
+Do all foods contain sugar?,BOOLEAN
+Provide the residual sugar levels of the bottom 2 wines with the lowest quality ratings.,LIST
+Which graphext cluster is the most common among the patents?,TEXT
+List the genders of the bottom 4 purchases with the lowest total cost.,LIST
+List the view counts of the 6 least viewed talks.,LIST
+Is Disneyland_HongKong the most reviewed branch?,BOOLEAN
+What are the largest 2 y values in the dataset?.,LIST
+Which weekday has the least complaints?,TEXT
